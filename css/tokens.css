@@ -1,0 +1,112 @@
+/* ============================================================
+   tokens.css — Design system variables (theme, colors, spacing)
+   Brand colors inspired by a modern blue marketplace UI.
+   ============================================================ */
+
+:root,
+:host {
+  color-scheme: light;
+
+  /* Brand & semantic colors */
+  --primary: #135dfb;
+  --primary-bold: #2952ff;
+  --primary-dark: #1b3bcc;
+  --primary-ink: #135dfb;
+  --primary-light: #e7eefe;
+  --secondary: #e7eefe;
+  --surface: #ffffff;
+  --surface-raised: #ffffff;
+  --band: #f5f7fa;
+  --band-blue: #edf5ff;
+  --fade-blue: #e0eefe;
+  --wash-blue: #f2f5ff;
+  --hover-subtle: #f4f6fa;
+  --menu-active: #eef2ff;
+
+  --foreground: #373737;
+  --foreground-dark: #2a2d36;
+  --foreground-strong: #1b2330;
+  --foreground-soft: #595959;
+  --foreground-2: #8c8c8c;
+  --foreground-muted: #767676;
+  --caption-ink: #5b6170;
+
+  --border: #ececec;
+  --border-soft: #dfe5f1;
+  --border-muted: #e2e6ef;
+  --border-blue: #d0d6f5;
+  --border-blue-soft: #d6e0fb;
+
+  --success: #10bc00;
+  --success-ink: #0a8a00;
+  --success-light: #e7f8e5;
+  --error: #f32726;
+  --error-light: #fee9e9;
+  --warning: #fe9a00;
+  --warning-light: #ffefcc;
+  --gain: #0a7a00;
+  --star: #00b67a;
+
+  /* Typography */
+  --font-sans: "Roboto", "Noto Sans", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  --font-display: "Roboto", system-ui, sans-serif;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-full: 999px;
+
+  /* Shadows */
+  --shadow-benefit: 0 1px 2px rgba(30, 50, 120, 0.05), 0 8px 20px -10px rgba(30, 50, 120, 0.15);
+  --shadow-card: 0 1px 2px rgba(16, 24, 40, 0.04), 0 8px 24px -16px rgba(16, 24, 40, 0.18);
+  --shadow-card-hover: 0 4px 12px rgba(19, 93, 251, 0.1), 0 18px 36px -18px rgba(19, 93, 251, 0.28);
+  --shadow-popover: 0 12px 32px -8px rgba(15, 23, 42, 0.2), 0 2px 6px rgba(15, 23, 42, 0.06);
+  --shadow-drawer: -16px 0 48px rgba(15, 23, 42, 0.16);
+
+  /* Layout */
+  --container: 1280px;
+  --nav-height: 64px;
+  --page-pad: clamp(16px, 4vw, 48px);
+  --transition: 180ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --primary: #3a7bff;
+  --primary-bold: #548cff;
+  --primary-dark: #2952ff;
+  --primary-ink: #6ea2ff;
+  --primary-light: #16264c;
+  --secondary: #16264c;
+  --surface: #111726;
+  --surface-raised: #182033;
+  --band: #0d1220;
+  --band-blue: #101c36;
+  --fade-blue: #12203d;
+  --wash-blue: #131d34;
+  --hover-subtle: #1a2235;
+  --menu-active: #1b2a4d;
+
+  --foreground: #e6eaf3;
+  --foreground-dark: #f2f5fb;
+  --foreground-strong: #ffffff;
+  --foreground-soft: #b9c2d4;
+  --foreground-2: #8f9bb2;
+  --foreground-muted: #9aa5ba;
+  --caption-ink: #aeb8ca;
+
+  --border: #253047;
+  --border-soft: #28344d;
+  --border-muted: #24304a;
+  --border-blue: #2c457e;
+  --border-blue-soft: #2a3c6d;
+
+  --success-light: #102c15;
+  --error-light: #3a1618;
+  --warning-light: #3a2b10;
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.3), 0 10px 28px -18px rgba(0, 0, 0, 0.7);
+  --shadow-card-hover: 0 6px 18px rgba(0, 0, 0, 0.35), 0 18px 36px -18px rgba(58, 123, 255, 0.35);
+  --shadow-benefit: 0 2px 8px rgba(0, 0, 0, 0.25);
+}

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#135DFB" />
+  <title>Chaneelswap — Buy Channels &amp; Accounts for Sale</title>
+  <meta name="description" content="Verified channel marketplace — monetized, aged, 1K to 1M+ subscribers. Built-in escrow, fixed prices, 10,000+ deals closed since 2021." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Separated stylesheets -->
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+</head>
+<body>
+  <div id="root"></div>
+  <noscript>
+    <div style="padding:32px;font-family:Arial,sans-serif;text-align:center">
+      Please enable JavaScript to view the ChaneelSwap marketplace.
+    </div>
+  </noscript>
+
+  <!-- Vendored React 18 + Babel standalone (works offline) -->
+  <script src="vendor/react.production.min.js"></script>
+  <script src="vendor/react-dom.production.min.js"></script>
+  <script src="vendor/babel.min.js"></script>
+
+  <!-- Plain JavaScript layer: data, formatting, artwork, icons, boot -->
+  <script src="js/data.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/artwork.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/app-boot.js"></script>
+
+  <!-- React JSX layer: separate components, no build step required -->
+  <script type="text/babel" data-presets="react" src="react/components/BrandLogo.jsx"></script>
+  <script type="text/babel" data-presets="react" src="react/components/Header.jsx"></script>
+  <script type="text/babel" data-presets="react" src="react/components/Hero.jsx"></script>
+  <script type="text/babel" data-presets="react" src="react/components/Filters.jsx"></script>
+  <script type="text/babel" data-presets="react" src="react/components/ChannelCard.jsx"></script>
+  <script type="text/babel" data-presets="react" src="react/components/ChannelGrid.jsx"></script>
+  <script type="text/babel" data-presets="react" src="react/components/CategoryTiles.jsx"></script>
+  <script type="text/babel" data-presets="react" src="react/components/HowItWorks.jsx"></script>
+  <script type="text/babel" data-presets="react" src="react/components/Faq.jsx"></script>
+  <script type="text/babel" data-presets="react" src="react/components/Reviews.jsx"></script>
+  <script type="text/babel" data-presets="react" src="react/components/ComparisonTable.jsx"></script>
+  <script type="text/babel" data-presets="react" src="react/components/SeoContent.jsx"></script>
+  <script type="text/babel" data-presets="react" src="react/components/Footer.jsx"></script>
+  <script type="text/babel" data-presets="react" src="react/components/CartDrawer.jsx"></script>
+  <script type="text/babel" data-presets="react" src="react/components/ChannelModal.jsx"></script>
+  <script type="text/babel" data-presets="react" src="react/components/AuthModal.jsx"></script>
+  <script type="text/babel" data-presets="react" src="react/App.jsx"></script>
+
+  <!-- Mount React once Babel has compiled every JSX component -->
+  <script>
+    (function () {
+      function boot() {
+        if (window.chaneeelswapApp && window.chaneeelswapApp.mount) {
+          window.chaneeelswapApp.mount(document.getElementById("root"));
+        } else {
+          setTimeout(boot, 40);
+        }
+      }
+      boot();
+    })();
+  </script>
+</body>
+</html>
